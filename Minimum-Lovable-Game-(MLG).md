@@ -1,4 +1,5 @@
 ## Phase 1 - Basic resource gathering
+See the [v0.1.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.1.0) release for the playable version and source code of this phase!
 ### Stories
 As a player, I want to be able to assign pawns to work on gathering resources so that I can use the resources to build other objects
 ### Tasks
@@ -13,6 +14,8 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 	* Wood amount is visible on HUD
 
 ![Phase 1 Wireframe](https://github.com/cosmic-canopy-studio/rimidle/assets/1320320/a42e64f1-57fc-40d1-a8b3-b36a164efbc4)
+
+
 
 ## Phase 2 - Basic crafting
 ### Stories
