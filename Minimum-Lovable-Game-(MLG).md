@@ -12,7 +12,7 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 * Assign Pawn to work at tree (Select pawn, click tree)
 	* Passive wood gain
 	* Wood amount is visible on HUD
-
+### Wireframe
 ![Phase 1 Wireframe](https://github.com/cosmic-canopy-studio/rimidle/assets/1320320/a42e64f1-57fc-40d1-a8b3-b36a164efbc4)
 
 
