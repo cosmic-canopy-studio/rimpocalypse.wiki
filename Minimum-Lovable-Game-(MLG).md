@@ -19,19 +19,25 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 
 ## Phase 2 - Basic crafting
 ### Stories
-As a player, I want to be able to build objects in order to unlock additional crafting and work options
+As a player, I want to be able to build world objects (i.e. buildings or furniture) in order to unlock additional crafting and work options
+
+As a player, I want to be able to assign my pawn to work at a crafting station in order to produce new objects from existing resources.
+
+As a player, I want to be able to select the output of the crafting station from a menu of choices based on currently available options in order to craft more advanced objects.
+
 ### Tasks
 * Create build menu scene
 	* Build menu shows current options as buttons
 		* Each option has a cost, is greyed out if not met
 	* Clicking a button deducts the resource cost and creates an instance of the building in the main scene
-* Building scene
+* Crafting table building scene
 	* Derives from same work object as tree
 	* Instances created upon building
-* Select craft
+* Select craft for crafting table menu scene
 	* Display options of craftable objects at building, as well as input and labor costs
 * Assign pawn to work at building
 	* Inputs resources
+		* Warns if insufficient resources are available
 	* Labor counter
 	* Outputs selected item
 
