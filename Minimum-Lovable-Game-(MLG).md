@@ -2,6 +2,8 @@
 See the [v0.1.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.1.0) release for the playable version and source code of this phase!
 ### Stories
 As a player, I want to be able to assign pawns to work on gathering resources so that I can use the resources to build other objects
+### Wireframe
+![Phase 1 Wireframe](https://github.com/cosmic-canopy-studio/rimidle/assets/1320320/a42e64f1-57fc-40d1-a8b3-b36a164efbc4)
 ### Tasks
 * Create Tree scene
 	* Tree is visible on screen. 
@@ -12,18 +14,15 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 * Assign Pawn to work at tree (Select pawn, click tree)
 	* Passive wood gain
 	* Wood amount is visible on HUD
-### Wireframe
-![Phase 1 Wireframe](https://github.com/cosmic-canopy-studio/rimidle/assets/1320320/a42e64f1-57fc-40d1-a8b3-b36a164efbc4)
-
 
 
 ## Phase 2 - Basic crafting
 ### Stories
-As a player, I want to be able to build world objects (i.e. buildings or furniture) in order to unlock additional crafting and work options
+1. As a player, I want to be able to build world objects (i.e. buildings or furniture) in order to unlock additional crafting and work options
 
-As a player, I want to be able to assign my pawn to work at a crafting station in order to produce new objects from existing resources.
+1. As a player, I want to be able to assign my pawn to work at a crafting station in order to produce new objects from existing resources.
 
-As a player, I want to be able to select the output of the crafting station from a menu of choices based on currently available options in order to craft more advanced objects.
+1. As a player, I want to be able to select the output of the crafting station from a menu of choices based on currently available options in order to craft more advanced objects.
 
 ### Tasks
 * Create build menu scene
