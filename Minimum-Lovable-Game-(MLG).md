@@ -49,4 +49,5 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 * Move selected highlight logic from code to animation
 ### Phase 2
 * Create move_to function for pawn to reduce DRY
+* Animate resource addition and deduction
 
