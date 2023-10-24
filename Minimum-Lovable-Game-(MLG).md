@@ -47,4 +47,6 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 	* Add work completed / resources added animation
 * Create common ancestor for pawn & tree to handle duplicative properties for later scale
 * Move selected highlight logic from code to animation
+### Phase 2
+* Create move_to function for pawn to reduce DRY
 
