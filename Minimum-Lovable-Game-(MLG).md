@@ -17,6 +17,7 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 
 
 ## Phase 2 - Basic crafting
+See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.0) release for the playable version and source code of this phase!
 ### Stories
 1. As a player, I want to be able to build world objects (i.e. buildings or furniture) in order to unlock additional crafting and work options
 
