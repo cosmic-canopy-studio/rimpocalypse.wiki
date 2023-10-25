@@ -22,23 +22,28 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 
 1. As a player, I want to be able to assign my pawn to work at a crafting station in order to produce new objects from existing resources.
 
-1. As a player, I want to be able to select the output of the crafting station from a menu of choices based on currently available options in order to craft more advanced objects.
-
 ### Tasks
 * Create build menu scene
 	* Build menu shows current options as buttons
 		* Each option has a cost, is greyed out if not met
 	* Clicking a button deducts the resource cost and creates an instance of the building in the main scene
 * Crafting table building scene
-	* Derives from same work object as tree
-	* Instances created upon building
-* Select craft for crafting table menu scene
-	* Display options of craftable objects at building, as well as input and labor costs
+	* Labor counter for building work progress
 * Assign pawn to work at building
-	* Inputs resources
+	* Initial work builds building
+	* Inputs resources when crafting
 		* Warns if insufficient resources are available
-	* Labor counter
 	* Outputs selected item
+
+## Phase 3 - Advanced Crafting
+### Stories
+1. As a player, I want to be able to select the output of the crafting station from a menu of choices based on currently available options in order to craft more advanced objects.
+
+### Tasks
+* Select craft for crafting table menu scene
+	* Display options of craftable objects at building, as well as input resources, required tool(s), and labor costs
+	* Working at crafting table creates item instances
+
 
 ## Follow-up tasks (QoL/ Tech debt)
 ### Phase 1
@@ -48,6 +53,7 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 * Create common ancestor for pawn & tree to handle duplicative properties for later scale
 * Move selected highlight logic from code to animation
 ### Phase 2
-* Create move_to function for pawn to reduce DRY
+* Create move_to function for pawn to move to work site
+* Buildings derive from common work object (tree, crafting spot)
 * Animate resource addition and deduction
 
