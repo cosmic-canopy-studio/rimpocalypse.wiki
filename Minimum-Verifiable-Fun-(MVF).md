@@ -100,12 +100,12 @@ As stated in the objective, we believe this feature list provides us with a basi
 ## Follow-up tasks (QoL/ Tech debt)
 ### Phase 1
 - [ ] Add global activity (work) timer (currently local to pawn)
-- [x] Add work progress bar on work object
+- [x] Add work progress bar on work object - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.1)
 - [ ] Add work completed / resources added animation
 - [ ] Create common ancestor for pawn & tree to handle duplicative properties for later scale
-- [x] Move selected highlight logic from code to animation
+- [x] Move selected highlight logic from code to animation - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.1)
 ### Phase 2
-- [x] Create move_to function for pawn to move to work site
+- [x] Create move_to function for pawn to move to work site - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.1)
 - [ ] Buildings derive from common work object (tree, crafting spot)
 - [ ] Animate resource addition and deduction
 ### Phase 3
