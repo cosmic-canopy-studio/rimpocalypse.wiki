@@ -1,3 +1,6 @@
+## Overview
+The goal is to implement the most basic set of features for pawn interaction and crafting to enable experimentation with other aspects of game play in pursuit of enabling people (include ourselves) to have a good time.
+
 ## Phase 1 - Basic resource gathering
 See the [v0.1.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.1.0) release for the playable version and source code of this phase!
 ### Stories
