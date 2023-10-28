@@ -9,14 +9,14 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 ![Phase 1 Wireframe](https://github.com/cosmic-canopy-studio/rimidle/assets/1320320/a42e64f1-57fc-40d1-a8b3-b36a164efbc4)
 ### Tasks
 * Create Tree scene
-	* Tree is visible on screen. 
-	* Can be clicked.
+  * Tree is visible on screen. 
+  * Can be clicked.
 * Create Pawn scene
-	* Pawn is visible on screen.
-	* Can be selected
+  * Pawn is visible on screen.
+  * Can be selected
 * Assign Pawn to work at tree (Select pawn, click tree)
-	* Passive wood gain
-	* Wood amount is visible on HUD
+  * Passive wood gain
+  * Wood amount is visible on HUD
 
 
 ## Phase 2 - Basic crafting
@@ -28,16 +28,16 @@ See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 
 ### Tasks
 * Create build menu scene
-	* Build menu shows current options as buttons
-		* Each option has a cost, is greyed out if not met
-	* Clicking a button deducts the resource cost and creates an instance of the building in the main scene
+  * Build menu shows current options as buttons
+    * Each option has a cost, is greyed out if not met
+  * Clicking a button deducts the resource cost and creates an instance of the building in the main scene
 * Crafting table building scene
-	* Labor counter for building work progress
+  * Labor counter for building work progress
 * Assign pawn to work at building
-	* Initial work builds building
-	* Inputs resources when crafting
-		* Warns if insufficient resources are available
-	* Outputs selected item
+  * Initial work builds building
+  * Inputs resources when crafting
+    * Warns if insufficient resources are available
+  * Outputs selected item
 
 ## Phase 3 - Advanced Gathering
 
@@ -66,14 +66,17 @@ See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 
 ### Tasks
 * Select craft for crafting table menu scene
-	* Display options of craftable objects at building, as well as input resources, required tool(s), and labor costs
-	* Working at crafting table creates item instances
+  * Display options of craftable objects at building, as well as input resources, required tool(s), and labor costs
+  * Working at crafting table creates item instances
 
 
 ## Phase 5 - Simple construction
 ### Stories
 1. As a player, I want to be able to construct world objects such as walls, beds, and crafting stations to allow me to build a base that provides for pawn needs and enables more complex crafts
 
+### Tasks
+* Create object placement work flow
+  * Remove static crafting table instance
 
 ## Phase 6 - Basic Pawn AI
 ### Stories
