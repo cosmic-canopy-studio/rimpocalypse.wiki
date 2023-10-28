@@ -36,25 +36,44 @@ See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 		* Warns if insufficient resources are available
 	* Outputs selected item
 
-## Phase 3 - Advanced Crafting
+## Phase 3 - Advanced Gathering
+
 ### Stories
+
+1. As a player, I want to be able to gather resources by scavenging loose items (such as sticks and rocks), so I can craft simple tools to aid in more complex gathering and crafting.
+
+1. As a player, I want to be able to craft simple tools that can be equipped to used while gathering and crafting.
+
+1. As a player, I want to be able to use tools to speed up resources gathering and gather advanced resources that cannot be gathered without tools so that I can craft more complex recipes.
+
+## Phase 4 - Advanced Crafting
+### Stories
+
 1. As a player, I want to be able to select the output of the crafting station from a menu of choices based on currently available options in order to craft more advanced objects.
+
+1. As a player, I want to be able to craft complex recipes that require tools in addition to resources to craft.
 
 ### Tasks
 * Select craft for crafting table menu scene
 	* Display options of craftable objects at building, as well as input resources, required tool(s), and labor costs
 	* Working at crafting table creates item instances
 
+## Phase 5 - Basic Pawn AI
+### Stories
+
+1. As a player, I want to be able to assign priorities to my pawn so that it will perform tasks automatically.
+
+1. As a player, I want to be able to manually queue tasks for my pawn so that it will perform the tasks in order.
 
 ## Follow-up tasks (QoL/ Tech debt)
 ### Phase 1
-* Add global activity timer (currently local to pawn)
-* Add work progress bar on work object
-	* Add work completed / resources added animation
-* Create common ancestor for pawn & tree to handle duplicative properties for later scale
-* Move selected highlight logic from code to animation
+- [ ] Add global activity timer (currently local to pawn)
+- [x] Add work progress bar on work object
+- [ ] Add work completed / resources added animation
+- [ ] Create common ancestor for pawn & tree to handle duplicative properties for later scale
+- [x] Move selected highlight logic from code to animation
 ### Phase 2
-* Create move_to function for pawn to move to work site
-* Buildings derive from common work object (tree, crafting spot)
-* Animate resource addition and deduction
+- [x] Create move_to function for pawn to move to work site
+- [ ] Buildings derive from common work object (tree, crafting spot)
+- [ ] Animate resource addition and deduction
 
