@@ -14,4 +14,4 @@ Note: Features mentioned here are aspirational, we intend to experiment in combi
 * MelvorIdle: Simplifying game mechanics from more complex games in to simple mini-games
 
 ## Status
-Currently pursuing [Minimum Viable Fun (MVF) feature](https://github.com/cosmic-canopy-studio/rimidle/wiki/Minimum-Verifiable-Fun-(MVF)) implementation.
+Currently pursuing [Minimum Verifiable Fun (MVF) feature](https://github.com/cosmic-canopy-studio/rimidle/wiki/Minimum-Verifiable-Fun-(MVF)) implementation.
