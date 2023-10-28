@@ -1,5 +1,5 @@
-## Overview
-The goal is to implement the most basic set of features for pawn interaction and crafting to enable experimentation with other aspects of game play in pursuit of enabling people (include ourselves) to have a good time.
+## Objective
+The objective of the Minimum Verifiable Fun (MVF) stage of development is to implement the most basic set of features for pawn interaction and crafting to enable experimentation with other aspects of game play in pursuit of allowing people (include ourselves) to have a good time playing the game.
 
 ## Phase 1 - Basic resource gathering
 See the [v0.1.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.1.0) release for the playable version and source code of this phase!
@@ -43,11 +43,19 @@ See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 
 ### Stories
 
-1. As a player, I want to be able to gather resources by scavenging loose items (such as sticks and rocks), so I can craft simple tools to aid in more complex gathering and crafting.
+1. As a player, I want to be able to gather resources by scavenging loose items (such as wood and stone), so I can craft simple tools to aid in more complex gathering and crafting.
 
 1. As a player, I want to be able to craft simple tools that can be equipped to used while gathering and crafting.
 
 1. As a player, I want to be able to use tools to speed up resources gathering and gather advanced resources that cannot be gathered without tools so that I can craft more complex recipes.
+
+### Tasks
+* Create wood and stone world objects that can be selected to instruct the pawn to move to and pick up the item
+* Add crafting menu to top level menu
+  * Add hammer and axe recipe
+* Implement tool effect logic  
+  * Hammer becomes a requirement for building the bed at the craft station
+  * Axe double work output for pawn at trees
 
 ## Phase 4 - Advanced Crafting
 ### Stories
@@ -61,16 +69,37 @@ See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 	* Display options of craftable objects at building, as well as input resources, required tool(s), and labor costs
 	* Working at crafting table creates item instances
 
-## Phase 5 - Basic Pawn AI
+
+## Phase 5 - Simple construction
+### Stories
+1. As a player, I want to be able to construct world objects such as walls, beds, and crafting stations to allow me to build a base that provides for pawn needs and enables more complex crafts
+
+
+## Phase 6 - Basic Pawn AI
 ### Stories
 
 1. As a player, I want to be able to assign priorities to my pawn so that it will perform tasks automatically.
 
 1. As a player, I want to be able to manually queue tasks for my pawn so that it will perform the tasks in order.
 
+## Phase 7 - Basic inventory
+### Stories
+1. As a player, I want to be able to manage my pawn's inventory and equipment so that I can optimize the pawn's effectiveness at different tasks (such as resource gathering, hauling, defense, etc).
+
+1. As a player, I want to be able to create inventory stockpiles to allow for the centralization of resources for use in other tasks.
+
+## Phase 8 - Basic needs
+### Stories
+1. As a player, I want to be able to see my pawn's basic needs (hunger, thirst, sleep) so that I can manage them appropriately.
+
+1. As a player, I want to be able to directly or indirectly provide for my pawns needs, such as directly ordering them to eat or providing a place to eat and AI priority to use it as needed, so that my pawns can have their needs met and continue to function.
+
+## Conclusion of MVF feature implementation
+As stated in the objective, we believe this feature list provides us with a basic set of systems that we can experiment in testing additional features or variations of settings with.
+
 ## Follow-up tasks (QoL/ Tech debt)
 ### Phase 1
-- [ ] Add global activity timer (currently local to pawn)
+- [ ] Add global activity (work) timer (currently local to pawn)
 - [x] Add work progress bar on work object
 - [ ] Add work completed / resources added animation
 - [ ] Create common ancestor for pawn & tree to handle duplicative properties for later scale
@@ -79,4 +108,8 @@ See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 - [x] Create move_to function for pawn to move to work site
 - [ ] Buildings derive from common work object (tree, crafting spot)
 - [ ] Animate resource addition and deduction
+### Phase 3
+- [ ] Create a more detailed and dynamic way of managing inventory / resources. Currently everything is static and global.
+- [ ] Begin instancing all game objects, moving away from static Pawn, Tree, Crafting Bench objects in the game world.
+- [ ] Simple proc-gen for terrain (i.e. trees, sticks, rocks, etc)
 
