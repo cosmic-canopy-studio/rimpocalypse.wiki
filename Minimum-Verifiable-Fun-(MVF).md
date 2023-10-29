@@ -117,3 +117,4 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Simple proc-gen for terrain (i.e. trees, sticks, rocks, etc)
 - [ ] Make resource HUD dynamically load based on current resources
 - [ ] Clean up crafting menu node hierarchy & fix responsiveness to child scene sizing
+- [ ] Dynamically / automatically refresh recipe requirement fulfillment
