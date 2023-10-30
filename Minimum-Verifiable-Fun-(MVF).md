@@ -118,3 +118,4 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Make resource HUD dynamically load based on current resources
 - [ ] Clean up crafting menu node hierarchy & fix responsiveness to child scene sizing
 - [ ] Dynamically / automatically refresh recipe requirement fulfillment
+- [ ] Explore grid-based movement options
