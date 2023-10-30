@@ -40,7 +40,7 @@ See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
   * Outputs selected item
 
 ## Phase 3 - Advanced Gathering
-
+See the [v0.3.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.3.0) release for the playable version and source code of this phase!
 ### Stories
 
 1. As a player, I want to be able to gather resources by scavenging loose items (such as wood and stone), so I can craft simple tools to aid in more complex gathering and crafting.
@@ -114,3 +114,5 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Clean up crafting menu node hierarchy & fix responsiveness to child scene sizing
 - [ ] Dynamically / automatically refresh recipe requirement fulfillment
 - [ ] Test grid-based movement options
+### Phase 4
+- [ ] Animate progress bar (slowly fade to hide when not used, animate increase)
