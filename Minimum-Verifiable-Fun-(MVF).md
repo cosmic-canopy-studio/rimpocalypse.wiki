@@ -110,7 +110,6 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [x] Create move_to function for pawn to move to work site - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.1)
 - [ ] Buildings derive from common work object (tree, crafting spot)
 ### Phase 3
-- [ ] Begin instancing all game objects, moving away from static Pawn, Tree, Crafting Bench objects in the game world.
 - [ ] Simple proc-gen for terrain (i.e. trees, sticks, rocks, etc)
 - [ ] Clean up crafting menu node hierarchy & fix responsiveness to child scene sizing
 - [ ] Dynamically / automatically refresh recipe requirement fulfillment
