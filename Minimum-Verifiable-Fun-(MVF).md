@@ -47,14 +47,13 @@ See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 
 1. As a player, I want to be able to craft simple tools that can be equipped to used while gathering and crafting.
 
-1. As a player, I want to be able to use tools to speed up resources gathering and gather advanced resources that cannot be gathered without tools so that I can craft more complex recipes.
+1. As a player, I want to be able to use tools to speed up resources gathering.
 
 ### Tasks
 * Create wood and stone world objects that can be selected to instruct the pawn to move to and pick up the item
 * Add crafting menu to top level menu
   * Add hammer and axe recipe
 * Implement tool effect logic  
-  * Hammer becomes a requirement for building the bed at the craft station
   * Axe double work output for pawn at trees
 
 ## Phase 4 - Advanced Crafting
@@ -65,6 +64,8 @@ See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 1. As a player, I want to be able to craft complex recipes that require tools in addition to resources to craft.
 
 ### Tasks
+* Implement tool effect logic  
+  * Hammer becomes a requirement for building the bed at the craft station
 * Select craft for crafting table menu scene
   * Display options of craftable objects at building, as well as input resources, required tool(s), and labor costs
   * Working at crafting table creates item instances
@@ -102,20 +103,15 @@ As stated in the objective, we believe this feature list provides us with a basi
 
 ## Follow-up tasks (QoL/ Tech debt)
 ### Phase 1
-- [ ] Add global activity (work) timer (currently local to pawn)
 - [x] Add work progress bar on work object - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.1)
 - [ ] Add work completed / resources added animation
-- [ ] Create common ancestor for pawn & tree to handle duplicative properties for later scale
 - [x] Move selected highlight logic from code to animation - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.1)
 ### Phase 2
 - [x] Create move_to function for pawn to move to work site - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.1)
 - [ ] Buildings derive from common work object (tree, crafting spot)
-- [ ] Animate resource addition and deduction
 ### Phase 3
-- [ ] Create a more detailed and dynamic way of managing inventory / resources. Currently everything is static and global.
 - [ ] Begin instancing all game objects, moving away from static Pawn, Tree, Crafting Bench objects in the game world.
 - [ ] Simple proc-gen for terrain (i.e. trees, sticks, rocks, etc)
-- [ ] Make resource HUD dynamically load based on current resources
 - [ ] Clean up crafting menu node hierarchy & fix responsiveness to child scene sizing
 - [ ] Dynamically / automatically refresh recipe requirement fulfillment
-- [ ] Explore grid-based movement options
+- [ ] Test grid-based movement options
