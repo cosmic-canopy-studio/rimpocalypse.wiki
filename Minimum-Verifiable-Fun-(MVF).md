@@ -118,3 +118,5 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Animate progress bar (slowly fade to hide when not used, animate increase)
 - [ ] Migrate craft processing from delta time to effort
 - [ ] Refactor player work timer to make non-production tasks more responsive
+### Phase 5
+- [ ] Fix ghost placement positions for non-standard (16x16) sized objects
