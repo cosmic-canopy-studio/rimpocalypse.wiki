@@ -57,6 +57,7 @@ See the [v0.3.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
   * Axe double work output for pawn at trees
 
 ## Phase 4 - Advanced Crafting
+See the [v0.4.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.4.0) release for the playable version and source code of this phase!
 ### Stories
 
 1. As a player, I want to be able to select the output of the crafting station from a menu of choices based on currently available options in order to craft more advanced objects.
