@@ -73,6 +73,7 @@ See the [v0.4.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 
 
 ## Phase 5 - Simple construction
+See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.5.0) release for the playable version and source code of this phase!
 ### Stories
 1. As a player, I want to be able to construct world objects such as walls, beds, and crafting stations to allow me to build a base that provides for pawn needs and enables more complex crafts
 
