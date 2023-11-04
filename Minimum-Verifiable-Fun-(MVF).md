@@ -88,6 +88,14 @@ See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 
 1. As a player, I want to be able to manually queue tasks for my pawn so that it will perform the tasks in order.
 
+### Tasks
+* Create crafting queues for sequential crafting
+* Allow building blueprints without resources
+  * Resources consumed in initiation of build
+* Create resource targets
+* Create pawn task queue
+  * Create priority system to chose next task when idle
+
 ## Phase 7 - Basic inventory
 ### Stories
 1. As a player, I want to be able to manage my pawn's inventory and equipment so that I can optimize the pawn's effectiveness at different tasks (such as resource gathering, hauling, defense, etc).
