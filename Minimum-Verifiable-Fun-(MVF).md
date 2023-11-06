@@ -134,3 +134,4 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Implement right mouse button for deselect player and object placement
 ### Phase 6
 - [ ] Fix object offsets (center of tree offset causes undesirable navigation issues)
+- [ ] Fix personal crafting handling (and progress bar visibility)
