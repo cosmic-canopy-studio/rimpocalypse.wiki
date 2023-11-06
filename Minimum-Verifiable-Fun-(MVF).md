@@ -132,3 +132,5 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Fix ghost placement positions for non-standard (16x16) sized objects
 - [ ] Subtract collision polygons from navigation mesh ([feature](https://github.com/godotengine/godot/pull/80796) anticipated in Godot 4.2)
 - [ ] Implement right mouse button for deselect player and object placement
+### Phase 6
+- [ ] Fix object offsets (center of tree offset causes undesirable navigation issues)
