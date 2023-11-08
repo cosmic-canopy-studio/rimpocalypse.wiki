@@ -81,7 +81,7 @@ See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 * Create object placement work flow
   * Remove static crafting table instance
 
-## Phase 6 - Basic Pawn AI
+## Phase 6 - Basic Task Management
 ### Stories
 
 1. As a player, I want to be able to assign priorities to my pawn so that it will perform tasks automatically.
@@ -92,9 +92,7 @@ See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 * Create crafting queues for sequential crafting
 * Allow building blueprints without resources
   * Resources consumed in initiation of build
-* Create resource targets
 * Create pawn task queue
-  * Create priority system to chose next task when idle
 
 ## Phase 7 - Basic inventory
 ### Stories
@@ -107,6 +105,12 @@ See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 1. As a player, I want to be able to see my pawn's basic needs (hunger, thirst, sleep) so that I can manage them appropriately.
 
 1. As a player, I want to be able to directly or indirectly provide for my pawns needs, such as directly ordering them to eat or providing a place to eat and AI priority to use it as needed, so that my pawns can have their needs met and continue to function.
+
+## Deferred - Basic AI
+This will be considered as one of the first post MVF feature experiments. The initial game play will focus on direct control (to be called "Hero mode"), with automated control coming later, potentially as an unlock.
+### Stories
+* Create priority system to chose next task when idle
+* Create resource targets for pawns to gather until reached
 
 ## Conclusion of MVF feature implementation
 As stated in the objective, we believe this feature list provides us with a basic set of systems that we can experiment in testing additional features or variations of settings with.
