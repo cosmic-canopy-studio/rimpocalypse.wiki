@@ -12,6 +12,7 @@ Note: Features mentioned here are aspirational, we intend to experiment in combi
 * Project Zomboid: Real-time complex survival simulation, modding capabilities
 * Caves of Qud
 * MelvorIdle: Simplifying game mechanics from more complex games in to simple mini-games
+* dotAge: Quirks, meta-progression of unlocks
 
 ## Status
 Currently pursuing [Minimum Verifiable Fun (MVF) feature](https://github.com/cosmic-canopy-studio/rimidle/wiki/Minimum-Verifiable-Fun-(MVF)) implementation.
