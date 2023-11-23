@@ -199,3 +199,5 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Add pause function for craft queue to pause all crafting until resumed
 - [ ] Add suspend function for craft queue items to skip them until un-suspended
 - [ ] Add functionality to increase/decrease priority of queue items
+### Phase 7
+- [ ] Clicking outside of windows should close them
