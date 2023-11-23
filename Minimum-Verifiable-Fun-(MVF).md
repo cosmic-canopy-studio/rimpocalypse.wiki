@@ -178,24 +178,23 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [x] Move selected highlight logic from code to animation - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.2.1)
 ### Phase 2
 - [x] Create move_to function for pawn to move to work site - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.2.1)
-- [ ] Buildings derive from common work object (tree, crafting spot)
+- [x] Buildings derive from common work object (tree, crafting spot) - Addressed in [v0.5.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.5.0)
 ### Phase 3
 - [ ] Simple proc-gen for terrain (i.e. trees, sticks, rocks, etc)
-- [ ] Clean up crafting menu node hierarchy & fix responsiveness to child scene sizing
-- [ ] Dynamically / automatically refresh recipe requirement fulfillment
-- [ ] Test grid-based movement options
+- [x] Clean up crafting menu node hierarchy & fix responsiveness to child scene sizing - Addressed in [v0.6.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.6.0)
+- [x] Dynamically / automatically refresh recipe requirement fulfillment - Addressed in [v0.6.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.6.0)
 ### Phase 4
 - [ ] Animate progress bar (slowly fade to hide when not used, animate increase)
-- [ ] Migrate craft processing from delta time to effort
-- [ ] Refactor player work timer to make non-production tasks more responsive
+- [x] Integrate craft processing delta time and effort - Addressed in [v0.5.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.5.0)
+- [x] Refactor player work timer to make non-production tasks more responsive - Addressed in [v0.6.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.6.0)
 ### Phase 5
 - [ ] Fix ghost placement positions for non-standard (16x16) sized objects
 - [ ] Subtract collision polygons from navigation mesh ([feature](https://github.com/godotengine/godot/pull/80796) anticipated in Godot 4.2)
-- [ ] Implement right mouse button for deselect player and object placement
+- [ ] Implement right mouse button for deselect object placement
 ### Phase 6
 - [ ] Fix object offsets (center of tree offset causes undesirable navigation issues)
 - [ ] Add crafting spot menu closure upon moving
-- [ ] Clean up menu item styling
+- [ ] Clean up menu item styling - Add all styles to theme rather than use them as overrides
 - [ ] Add pause function for craft queue to pause all crafting until resumed
 - [ ] Add suspend function for craft queue items to skip them until un-suspended
 - [ ] Add functionality to increase/decrease priority of queue items
