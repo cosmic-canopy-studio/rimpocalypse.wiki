@@ -1,4 +1,4 @@
-Welcome to the RimIdle wiki!
+Welcome to the RimPocalypse wiki!
 
 ## Concept
 Reimagining RimWorld style play with a focus on automation and systems building. Primary game play will involve setting priorities for pawns in pursuit of survival crafting and base building. Players will be able to directly control pawns for a more action-oriented style of play, as well as use simple logic systems to creatively automate pawns.
@@ -15,4 +15,4 @@ Note: Features mentioned here are aspirational, we intend to experiment in combi
 * dotAge: Quirks, meta-progression of unlocks
 
 ## Status
-Currently pursuing [Minimum Verifiable Fun (MVF) feature](https://github.com/cosmic-canopy-studio/rimidle/wiki/Minimum-Verifiable-Fun-(MVF)) implementation.
+Currently pursuing [Minimum Verifiable Fun (MVF) feature](https://github.com/cosmic-canopy-studio/rimpocalypse/wiki/Minimum-Verifiable-Fun-(MVF)) implementation.
