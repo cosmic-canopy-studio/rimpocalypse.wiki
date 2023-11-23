@@ -90,9 +90,6 @@ See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/t
 
 ### Tasks
 * Create crafting queues for sequential crafting
-* Allow building blueprints without resources
-  * Resources consumed in initiation of build
-* Create pawn task queue
 
 ## Phase 7 - Basic inventory
 ### Stories
@@ -109,8 +106,16 @@ See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/t
 ## Deferred - Basic AI
 This will be considered as one of the first post MVF feature experiments. The initial game play will focus on direct control (to be called "Hero mode"), with automated control coming later, potentially as an unlock.
 ### Stories
+* Create manual task queue to assign tasks to pawn
 * Create priority system to chose next task when idle
 * Create resource targets for pawns to gather until reached
+
+## Deferred - Advanced Construction
+This will allow for more detailed base planning and building. The initial game play will retain the craft and place system.
+### Stories
+* Allow building blueprints without resources
+  * Resources consumed in initiation of build
+
 
 ## Conclusion of MVF feature implementation
 As stated in the objective, we believe this feature list provides us with a basic set of systems that we can experiment in testing additional features or variations of settings with.
