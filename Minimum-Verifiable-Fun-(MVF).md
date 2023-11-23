@@ -82,6 +82,7 @@ See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/t
   * Remove static crafting table instance
 
 ## Phase 6 - Basic Task Management
+See the [v0.6.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.6.0) release for the playable version and source code of this phase!
 ### Stories
 
 1. As a player, I want to be able to queue crafts for my pawn so that it will craft them in order.
@@ -123,12 +124,21 @@ Add some simple audio and visual improvements
 
 1. As a player, I want visual effects that emphasize my actions, such as visually interesting highlights and VFX that complements actions
 
+1. As a player, I want a title screen that helps set the tone for the experience
+
+1. As a player, I want to be able to use the keyboard as well as the mouse to control the game
+
 ### Tasks
 1. Add sound effects for walking, gathering (chopping) and crafting (hammering)
 1. Add simple soundtrack
 1. Add animations for actions (walking, acting)
 1. Add VFX for menu item selection
 
+## Phase 10 - Intro / Tutorial
+This will provide a players with a quick overview of the game mechanics, done so via story, taking them through a few basic tasks.
+## Stories
+1. As a player, I want simple guidance on how to play the game that unfolds as part of a simple story line
+1. As a player, I want a help system to inform / remind me of how different game systems work.
 
 ## Deferred - Equipment system
 A drag and drop, Diablo-ish style equipment system, allowing players to equip different types of gear to specialize for tasks (currently items are used directly from inventory). This could also include backbacks to enhance inventory capacity, boots to increase movement speed, etc.
