@@ -201,3 +201,4 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Add functionality to increase/decrease priority of queue items
 ### Phase 7
 - [ ] Clicking outside of windows should close them
+- [ ] Fix build menu responsiveness / implement state chart
