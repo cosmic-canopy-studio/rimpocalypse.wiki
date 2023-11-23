@@ -94,19 +94,53 @@ See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/t
 
 ## Phase 7 - Basic inventory
 ### Stories
-1. As a player, I want to be able to manage my pawn's inventory and equipment so that I can optimize the pawn's effectiveness at different tasks (such as resource gathering, hauling, defense, etc).
+1. As a player, I want to be able to manage my pawn's inventory to manage a limited amount of space and see more info about items.
 
-1. As a player, I want to be able to create inventory stockpiles to allow for the centralization of resources for use in other tasks.
+### Tasks
+1. Create inventory menu
+1. Create item description / details tooltip
+1. Create item drop interaction
 
 ## Phase 8 - Basic needs
 ### Stories
 1. As a player, I want to be able to see my pawn's basic needs (hunger, thirst, sleep) so that I can manage them appropriately.
 
-1. As a player, I want to be able to directly or indirectly provide for my pawns needs, such as directly ordering them to eat or providing a place to eat and AI priority to use it as needed, so that my pawns can have their needs met and continue to function.
+1. As a player, I want to be able to ordering them to eat or drink so that my pawns can have their needs met and continue to function.
+
+### Tasks
+1. Create need system for hunger, thirst, and sleep
+1. Create need UI window
+1. Create need fulfillment items (food, water, use bed action)
+
+## Phase 9 - UX Polish
+Add some simple audio and visual improvements
+### Stories
+1. As a player, I want sound effects that emphasize the actions I'm performing
+
+1. As a player, I want music that suits the mood of the game (initially light hearted and optimistic)
+
+1. As a player, I want simple character animations to create more immersion
+
+1. As a player, I want visual effects that emphasize my actions, such as visually interesting highlights and VFX that complements actions
+
+### Tasks
+1. Add sound effects for walking, gathering (chopping) and crafting (hammering)
+1. Add simple soundtrack
+1. Add animations for actions (walking, acting)
+1. Add VFX for menu item selection
+
+
+## Deferred - Equipment system
+A drag and drop, Diablo-ish style equipment system, allowing players to equip different types of gear to specialize for tasks (currently items are used directly from inventory). This could also include backbacks to enhance inventory capacity, boots to increase movement speed, etc.
 
 ## Deferred - Basic AI
 This will be considered as one of the first post MVF feature experiments. The initial game play will focus on direct control (to be called "Hero mode"), with automated control coming later, potentially as an unlock.
 ### Stories
+1. As a player, I want to be able to queue tasks and have my pawn execute them in order.
+1. As a player, I want to be able to set priorities of high level tasks, and have them generate tasks for themselves dynamically
+1. As a player, I want to indirectly provide for my pawns needs, providing a place to eat and AI priority to use it as needed.
+
+### Tasks
 * Create manual task queue to assign tasks to pawn
 * Create priority system to chose next task when idle
 * Create resource targets for pawns to gather until reached
@@ -114,9 +148,15 @@ This will be considered as one of the first post MVF feature experiments. The in
 ## Deferred - Advanced Construction
 This will allow for more detailed base planning and building. The initial game play will retain the craft and place system.
 ### Stories
+1. As a player, I want to be able to lay down building blueprints without having to build the item in advance, instead paying the resource cost at the time of construction
+
+1. As a player, I want to be able to create inventory stockpiles to allow for the centralization of resources for use in other tasks.
+
+### Tasks
+
 * Allow building blueprints without resources
   * Resources consumed in initiation of build
-
+* Create inventory objects that can hold items, such as chests
 
 ## Conclusion of MVF feature implementation
 As stated in the objective, we believe this feature list provides us with a basic set of systems that we can experiment in testing additional features or variations of settings with.
