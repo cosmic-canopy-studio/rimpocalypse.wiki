@@ -2,11 +2,11 @@
 The objective of the Minimum Verifiable Fun (MVF) stage of development is to implement the most basic set of features for pawn interaction and crafting to enable experimentation with other aspects of game play in pursuit of allowing people (include ourselves) to have a good time playing the game.
 
 ## Phase 1 - Basic resource gathering
-See the [v0.1.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.1.0) release for the playable version and source code of this phase!
+See the [v0.1.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.1.0) release for the playable version and source code of this phase!
 ### Stories
 As a player, I want to be able to assign pawns to work on gathering resources so that I can use the resources to build other objects
 ### Wireframe
-![Phase 1 Wireframe](https://github.com/cosmic-canopy-studio/rimidle/assets/1320320/a42e64f1-57fc-40d1-a8b3-b36a164efbc4)
+![Phase 1 Wireframe](https://github.com/cosmic-canopy-studio/rimpocalypse/assets/1320320/a42e64f1-57fc-40d1-a8b3-b36a164efbc4)
 ### Tasks
 * Create Tree scene
   * Tree is visible on screen. 
@@ -20,7 +20,7 @@ As a player, I want to be able to assign pawns to work on gathering resources so
 
 
 ## Phase 2 - Basic crafting
-See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.0) release for the playable version and source code of this phase!
+See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.2.0) release for the playable version and source code of this phase!
 ### Stories
 1. As a player, I want to be able to build world objects (i.e. buildings or furniture) in order to unlock additional crafting and work options
 
@@ -40,7 +40,7 @@ See the [v0.2.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
   * Outputs selected item
 
 ## Phase 3 - Advanced Gathering
-See the [v0.3.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.3.0) release for the playable version and source code of this phase!
+See the [v0.3.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.3.0) release for the playable version and source code of this phase!
 ### Stories
 
 1. As a player, I want to be able to gather resources by scavenging loose items (such as wood and stone), so I can craft simple tools to aid in more complex gathering and crafting.
@@ -57,7 +57,7 @@ See the [v0.3.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
   * Axe double work output for pawn at trees
 
 ## Phase 4 - Advanced Crafting
-See the [v0.4.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.4.0) release for the playable version and source code of this phase!
+See the [v0.4.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.4.0) release for the playable version and source code of this phase!
 ### Stories
 
 1. As a player, I want to be able to select the output of the crafting station from a menu of choices based on currently available options in order to craft more advanced objects.
@@ -73,7 +73,7 @@ See the [v0.4.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0
 
 
 ## Phase 5 - Simple construction
-See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.5.0) release for the playable version and source code of this phase!
+See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.5.0) release for the playable version and source code of this phase!
 ### Stories
 1. As a player, I want to be able to construct world objects such as walls, beds, and crafting stations to allow me to build a base that provides for pawn needs and enables more complex crafts
 
@@ -117,11 +117,11 @@ As stated in the objective, we believe this feature list provides us with a basi
 
 ## Follow-up tasks (QoL/ Tech debt)
 ### Phase 1
-- [x] Add work progress bar on work object - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.1)
+- [x] Add work progress bar on work object - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.2.1)
 - [ ] Add work completed / resources added animation
-- [x] Move selected highlight logic from code to animation - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.1)
+- [x] Move selected highlight logic from code to animation - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.2.1)
 ### Phase 2
-- [x] Create move_to function for pawn to move to work site - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimidle/releases/tag/v0.2.1)
+- [x] Create move_to function for pawn to move to work site - Addressed in [v0.2.1](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.2.1)
 - [ ] Buildings derive from common work object (tree, crafting spot)
 ### Phase 3
 - [ ] Simple proc-gen for terrain (i.e. trees, sticks, rocks, etc)
@@ -140,3 +140,4 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Fix object offsets (center of tree offset causes undesirable navigation issues)
 - [ ] Fix personal crafting handling (and progress bar visibility)
 - [ ] Add crafting spot menu closure upon moving
+- [ ] Clean up menu item styling
