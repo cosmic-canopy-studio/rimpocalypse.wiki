@@ -84,12 +84,13 @@ See the [v0.5.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/t
 ## Phase 6 - Basic Task Management
 ### Stories
 
-1. As a player, I want to be able to assign priorities to my pawn so that it will perform tasks automatically.
+1. As a player, I want to be able to queue crafts for my pawn so that it will craft them in order.
 
-1. As a player, I want to be able to manually queue tasks for my pawn so that it will perform the tasks in order.
+2. As a player, I want to be able to cancel queued crafts and reclaim the resources assigned to the craft.
 
 ### Tasks
 * Create crafting queues for sequential crafting
+* Create cancel queue item function
 
 ## Phase 7 - Basic inventory
 ### Stories
@@ -143,6 +144,8 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Implement right mouse button for deselect player and object placement
 ### Phase 6
 - [ ] Fix object offsets (center of tree offset causes undesirable navigation issues)
-- [ ] Fix personal crafting handling (and progress bar visibility)
 - [ ] Add crafting spot menu closure upon moving
 - [ ] Clean up menu item styling
+- [ ] Add pause function for craft queue to pause all crafting until resumed
+- [ ] Add suspend function for craft queue items to skip them until un-suspended
+- [ ] Add functionality to increase/decrease priority of queue items
