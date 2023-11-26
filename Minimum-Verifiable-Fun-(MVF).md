@@ -202,3 +202,4 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Clicking outside of windows should close them
 - [ ] Fix build menu responsiveness / implement state chart
 - [ ] Allow a dropped item to contain a quantity (i.e. one *or more*)
+- [ ] Implement phantom-camera add-on for better camera feel
