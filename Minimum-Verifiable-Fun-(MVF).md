@@ -94,6 +94,7 @@ See the [v0.6.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/t
 * Create cancel queue item function
 
 ## Phase 7 - Basic inventory
+See the [v0..0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.7.0) release for the playable version and source code of this phase!
 ### Stories
 1. As a player, I want to be able to manage my pawn's inventory to manage a limited amount of space and see more info about items.
 
