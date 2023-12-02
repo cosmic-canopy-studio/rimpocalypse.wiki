@@ -94,7 +94,7 @@ See the [v0.6.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/t
 * Create cancel queue item function
 
 ## Phase 7 - Basic inventory
-See the [v0..0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.7.0) release for the playable version and source code of this phase!
+See the [v0.7.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.7.0) release for the playable version and source code of this phase!
 ### Stories
 1. As a player, I want to be able to manage my pawn's inventory to manage a limited amount of space and see more info about items.
 
@@ -104,10 +104,11 @@ See the [v0..0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/ta
 1. Create item drop interaction
 
 ## Phase 8 - Basic needs
+See the [v0.8.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.8.0) release for the playable version and source code of this phase!
 ### Stories
-1. As a player, I want to be able to see my pawn's basic needs (hunger, thirst, sleep) so that I can manage them appropriately.
+1. As a player, I want to be able to see my pawn's basic needs (i.e. hunger) so that I can manage them appropriately.
 
-1. As a player, I want to be able to ordering them to eat or drink so that my pawns can have their needs met and continue to function.
+1. As a player, I want to be able to ordering them to eat so that my pawns can have their needs met and continue to function.
 
 ### Tasks
 1. Create need system for hunger
