@@ -110,9 +110,9 @@ See the [v0..0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/ta
 1. As a player, I want to be able to ordering them to eat or drink so that my pawns can have their needs met and continue to function.
 
 ### Tasks
-1. Create need system for hunger, thirst, and sleep
+1. Create need system for hunger
 1. Create need UI window
-1. Create need fulfillment items (food, water, use bed action)
+1. Create need fulfillment items (food)
 
 ## Phase 9 - UX Polish
 Add some simple audio and visual improvements
