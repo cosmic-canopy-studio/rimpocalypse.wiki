@@ -115,32 +115,55 @@ See the [v0.8.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/t
 1. Create need UI window
 1. Create need fulfillment items (food)
 
-## Phase 9 - UX Polish
-Add some simple audio and visual improvements
+## Phase 9 - Sound and Music
+Add some audio effects and a simple sound track
 ### Stories
 1. As a player, I want sound effects that emphasize the actions I'm performing
 
 1. As a player, I want music that suits the mood of the game (initially light hearted and optimistic)
 
-1. As a player, I want simple character animations to create more immersion
-
-1. As a player, I want visual effects that emphasize my actions, such as visually interesting highlights and VFX that complements actions
-
-1. As a player, I want a title screen that helps set the tone for the experience
-
-1. As a player, I want to be able to use the keyboard as well as the mouse to control the game
-
 ### Tasks
 1. Add sound effects for walking, gathering (chopping) and crafting (hammering)
 1. Add simple soundtrack
+
+
+## Phase 10 - Animation & VFX
+### Stories
+1. As a player, I want simple character animations to create more immersion
+
+1. As a player, I want visual effects that emphasize my actions, such as visually interesting highlights and VFX that complements actions
+### Tasks
 1. Add animations for actions (walking, acting)
 1. Add VFX for menu item selection
 
-## Phase 10 - Intro / Tutorial
+
+## Phase 11 - Title Screen & Options menu
+### Stories
+1. As a player, I want a title screen that helps set the tone for the experience
+2. As a player, I want to be able to modify game options (resolution, UI size, sound, music) via a menu
+
+
+## Phase 12 - Keyboard & Controller support
+### Stories
+1. As a player, I want to be able to use the keyboard as well as the mouse to control the game.
+2. As a player, I want to be able to use a controller to play the game.
+
+
+## Phase 13 - On-screen Help & Help Menu
+### Stories
+1. As a player, I want an on screen help system to inform / remind me of how different game systems work.
+2. As a player, I want a menu screen that describes how different game mechanics works.
+
+
+## Phase 14 - Intro / Tutorial
 This will provide a players with a quick overview of the game mechanics, done so via story, taking them through a few basic tasks.
-## Stories
+### Stories
 1. As a player, I want simple guidance on how to play the game that unfolds as part of a simple story line
-1. As a player, I want a help system to inform / remind me of how different game systems work.
+
+
+## Phase 15 - Publish demo to itch.io
+### Stories
+1. As a player, I want to be able to find and play the game on itch.io
 
 ## Deferred - Equipment system
 A drag and drop, Diablo-ish style equipment system, allowing players to equip different types of gear to specialize for tasks (currently items are used directly from inventory). This could also include backbacks to enhance inventory capacity, boots to increase movement speed, etc.
