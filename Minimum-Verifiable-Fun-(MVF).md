@@ -116,6 +116,8 @@ See the [v0.8.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/t
 1. Create need fulfillment items (food)
 
 ## Phase 9 - Sound and Music
+See the [v0.9.0](https://github.com/cosmic-canopy-studio/rimpocalypse/releases/tag/v0.9.0) release for the playable version and source code of this phase!
+
 Add some audio effects and a simple sound track
 ### Stories
 1. As a player, I want sound effects that emphasize the actions I'm performing
