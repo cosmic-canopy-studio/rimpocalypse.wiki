@@ -231,3 +231,5 @@ As stated in the objective, we believe this feature list provides us with a basi
 - [ ] Allow a dropped item to contain a quantity (i.e. one *or more*)
 - [ ] Implement phantom-camera add-on for better camera feel
 - [ ] Fix collision handling for clicks (currently selects all overlapping bodies for dropped items)
+### Phase 10
+- [ ] Handle inventory full / item overflow
